@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2026-11-26T00:00:00Z" product-name="ps14_address">
+    <header/>
+    <body>
+      <trans-unit id="tt_address.additional-description">
+        <source>Additional description</source>
+      </trans-unit>
+      <trans-unit id="tt_address.additional-description.description">
+        <source>Shown below the address, e.g. directions or notes.</source>
+      </trans-unit>
+      <trans-unit id="tt_address.maps-link">
+        <source>Map link</source>
+      </trans-unit>
+      <trans-unit id="tt_address.maps-link.description">
+        <source>Overrides the link generated from latitude and longitude.</source>
+      </trans-unit>
+      <trans-unit id="tt_address.directors">
+        <source>Managing directors</source>
+      </trans-unit>
+      <trans-unit id="tt_address.commercial-register">
+        <source>Commercial register</source>
+      </trans-unit>
+      <trans-unit id="tt_address.registered-office">
+        <source>Registered office</source>
+      </trans-unit>
+      <trans-unit id="tt_address.vat-number">
+        <source>VAT ID</source>
+      </trans-unit>
+      <trans-unit id="tt_address.palette.legal">
+        <source>Legal information (imprint)</source>
+      </trans-unit>
+      <trans-unit id="tt_address.tab.opening-hours">
+        <source>Opening hours</source>
+      </trans-unit>
+      <trans-unit id="tt_address.opening-hours">
+        <source>Opening hours</source>
+      </trans-unit>
+      <trans-unit id="tt_address.opening-hours-description">
+        <source>Note on opening hours</source>
+      </trans-unit>
+      <trans-unit id="tt_address.opening-hours-description.description">
+        <source>Free text below the opening hours, e.g. holidays.</source>
+      </trans-unit>
+      <trans-unit id="opening-hours">
+        <source>Opening hours</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days">
+        <source>Days</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days-title">
+        <source>Title of the days</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days-title.description">
+        <source>Replaces the list of days in the output, e.g. "Monday - Thursday".</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.open-at">
+        <source>Opens at</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.close-at">
+        <source>Closes at</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.category">
+        <source>Type</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.category.description">
+        <source>Subcategory of the category with the identifier "opening-hours-type", e.g. business hours or goods receipt.</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.monday">
+        <source>Monday</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.tuesday">
+        <source>Tuesday</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.wednesday">
+        <source>Wednesday</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.thursday">
+        <source>Thursday</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.friday">
+        <source>Friday</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.saturday">
+        <source>Saturday</source>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.sunday">
+        <source>Sunday</source>
+      </trans-unit>
+      <trans-unit id="address.title">
+        <source>Address</source>
+      </trans-unit>
+      <trans-unit id="address.description">
+        <source>Address with contact details and opening hours</source>
+      </trans-unit>
+      <trans-unit id="address.flexform">
+        <source>Options</source>
+      </trans-unit>
+      <trans-unit id="address.variant.default">
+        <source>Address</source>
+      </trans-unit>
+      <trans-unit id="address.variant.imprint">
+        <source>Imprint</source>
+      </trans-unit>
+      <trans-unit id="flexform.sheet.main">
+        <source>Address</source>
+      </trans-unit>
+      <trans-unit id="flexform.sheet.display">
+        <source>Display</source>
+      </trans-unit>
+      <trans-unit id="flexform.sheet.seo">
+        <source>Structured data</source>
+      </trans-unit>
+      <trans-unit id="flexform.address">
+        <source>Address record</source>
+      </trans-unit>
+      <trans-unit id="flexform.show-name">
+        <source>Show name</source>
+      </trans-unit>
+      <trans-unit id="flexform.show-description">
+        <source>Show description</source>
+      </trans-unit>
+      <trans-unit id="flexform.show-location">
+        <source>Show postal address</source>
+      </trans-unit>
+      <trans-unit id="flexform.show-contact">
+        <source>Show contact details</source>
+      </trans-unit>
+      <trans-unit id="flexform.show-url">
+        <source>Show website</source>
+      </trans-unit>
+      <trans-unit id="flexform.show-opening-hours">
+        <source>Show opening hours</source>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data">
+        <source>Type</source>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data.description">
+        <source>Outputs the address as JSON-LD for search engines.</source>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data.none">
+        <source>None</source>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data.local-business">
+        <source>Local business</source>
+      </trans-unit>
+      <trans-unit id="flexform.opening-hours-category">
+        <source>Opening hours in the structured data</source>
+      </trans-unit>
+      <trans-unit id="flexform.opening-hours-category.description">
+        <source>Only opening hours of this type are included.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

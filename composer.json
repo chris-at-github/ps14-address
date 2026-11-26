@@ -1,32 +1,38 @@
 {
-	"name": "ps14/address",
-	"type": "typo3-cms-extension",
-	"description": "TYPO3 Extension for enhanced address functionality and output based on tt_address",
-	"keywords": [
-		"TYPO3",
-		"extension"
-	],
-	"homepage": "http://ps14.de/",
-	"require": {
-		"typo3/cms-core": "^12.4"
-	},
-	"suggest": {
-	},
-	"autoload": {
-		"psr-4": {
-			"Ps14\\Address\\": "Classes"
-		}
-	},
-	"license": "closed",
-	"authors": [
-		{
-			"name": "Christian Pschorr",
-			"email": "pschorr.christian@gmail.com"
-		}
-	],
-	"extra": {
-		"typo3/cms": {
-			"extension-key": "ps14_address"
-		}
-	}
+    "name": "ps14/ps14_address",
+    "type": "typo3-cms-extension",
+    "description": "Extends tt_address with legal data and opening hours and adds an address content element with JSON-LD.",
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "tt_address"
+    ],
+    "homepage": "https://ps14.de/",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Christian Pschorr",
+            "email": "pschorr.christian@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "friendsoftypo3/tt-address": "^10.0",
+        "ps14/ps14_foundation": "^14.0",
+        "typo3/cms-core": "^14.3",
+        "typo3/cms-fluid-styled-content": "^14.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ps14\\Address\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "ps14_address"
+        },
+        "branch-alias": {
+            "dev-main": "14.x-dev"
+        }
+    }
 }

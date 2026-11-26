@@ -1,0 +1,4 @@
+name: ps14/address
+label: Ps14 Address
+dependencies:
+  - foundation/settings

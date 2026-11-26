@@ -1,50 +1,23 @@
-tt_content {
-	list {
-		dataProcessing {
-			100 {
-				frameTypeClass.replacement.10 {
-					search = ce-addressrecord
-					replace = ce-address
-				}
-			}
+// ---------------------------------------------------------------------------------------------------------------------
+// Inhaltselement Adresse: Datensatz aus der FlexForm ({flexform} kommt aus lib.contentElement von ps14_foundation)
+tt_content.ps14_address =< lib.contentElement
+tt_content.ps14_address {
+  templateName = Address
+  templateRootPaths.50 = EXT:ps14_address/Resources/Private/Templates/Content/
+  partialRootPaths.50 = EXT:ps14_address/Resources/Private/Partials/
 
-			200 {
-				ps14address_record {
-					importCss {
-						10 = /assets/css/modules/address.css
-					}
-				}
-			}
-		}
-	}
+  dataProcessing {
+    20 = Ps14\Address\DataProcessing\AddressProcessor
+    20.uid.data = flexform: pi_flexform:address
+  }
 }
 
-plugin.tx_ps14address {
-	view {
-		layoutRootPaths {
-			10 = EXT:ps14_foundation/Resources/Private/Layouts/Content/
-			20 = EXT:ps14_address/Resources/Private/Layouts/
-			30 = EXT:ps14_site/Resources/Private/Extensions/Address/Layouts/
-		}
-
-		templateRootPaths {
-			10 = EXT:ps14_address/Resources/Private/Templates/
-			20 = EXT:ps14_site/Resources/Private/Extensions/Address/Templates/
-		}
-
-		partialRootPaths {
-			10 = EXT:ps14_address/Resources/Private/Partials/
-			20 = EXT:ps14_site/Resources/Private/Extensions/Address/Partials/
-			30 = EXT:ps14_foundation/Resources/Private/Partials/
-			40 = EXT:ps14_site/Resources/Private/Partials/
-		}
-	}
-
-	settings {
-		structuredDataTypes {
-			localBusiness = LLL:EXT:ps14_address/Resources/Private/Language/locallang_plugin.xlf:structured-datatype.local-business
-		}
-	}
+// ---------------------------------------------------------------------------------------------------------------------
+// Adresse des Anbieters fuer alle Seiten (z. B. Footer), Site Setting address.provider (Site Set ps14/address)
+page.10.dataProcessing {
+  1700 = Ps14\Address\DataProcessing\AddressProcessor
+  1700 {
+    uid = {$address.provider}
+    as = provider
+  }
 }
-
-module.tx_ps14address.settings < plugin.tx_ps14address.settings

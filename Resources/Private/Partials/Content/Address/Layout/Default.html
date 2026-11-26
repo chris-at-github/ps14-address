@@ -1,0 +1,36 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:ad="http://typo3.org/ns/Ps14/Address/ViewHelpers"
+    data-namespace-typo3-fluid="true">
+    <f:section name="Main">
+        <address class="address">
+            <f:if condition="{flexform.showName}">
+                <f:render partial="Content/Address/Item" section="Name" arguments="{_all}" />
+            </f:if>
+
+            <f:if condition="{flexform.showDescription}">
+                <f:render partial="Content/Address/Item" section="Description" arguments="{_all}" />
+            </f:if>
+
+            <f:if condition="{flexform.showLocation}">
+                <f:render partial="Content/Address/Item" section="Location" arguments="{_all}" />
+            </f:if>
+
+            <f:if condition="{flexform.showContact}">
+                <f:render partial="Content/Address/Item" section="Contact" arguments="{_all}" />
+            </f:if>
+
+            <f:if condition="{flexform.showOpeningHours}">
+                <f:render partial="Content/Address/Item" section="OpeningHours" arguments="{_all}" />
+            </f:if>
+
+            <f:if condition="{flexform.showDescription}">
+                <f:render partial="Content/Address/Item" section="AdditionalDescription" arguments="{_all}" />
+            </f:if>
+        </address>
+
+        <f:if condition="{flexform.structuredData} == 'localBusiness'">
+            <ad:jsonLd.localBusiness address="{address}" openingHoursCategory="{flexform.openingHoursCategory}" />
+        </f:if>
+    </f:section>
+</html>

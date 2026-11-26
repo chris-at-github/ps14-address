@@ -6,3 +6,7 @@ services:
 
   Ps14\Address\:
     resource: '../Classes/*'
+
+  # Instantiated by TypoScript dataProcessing
+  Ps14\Address\DataProcessing\AddressProcessor:
+    public: true

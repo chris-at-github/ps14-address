@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2026-11-26T00:00:00Z" product-name="ps14_address" target-language="de">
+    <header/>
+    <body>
+      <trans-unit id="tt_address.additional-description">
+        <target>Zusatzbeschreibung</target>
+      </trans-unit>
+      <trans-unit id="tt_address.additional-description.description">
+        <target>Wird unter der Adresse ausgegeben, z. B. Anfahrt oder Hinweise.</target>
+      </trans-unit>
+      <trans-unit id="tt_address.maps-link">
+        <target>Link zur Karte</target>
+      </trans-unit>
+      <trans-unit id="tt_address.maps-link.description">
+        <target>Ersetzt den aus Breiten- und Längengrad erzeugten Link.</target>
+      </trans-unit>
+      <trans-unit id="tt_address.directors">
+        <target>Geschäftsführung</target>
+      </trans-unit>
+      <trans-unit id="tt_address.commercial-register">
+        <target>Handelsregister</target>
+      </trans-unit>
+      <trans-unit id="tt_address.registered-office">
+        <target>Sitz der Gesellschaft</target>
+      </trans-unit>
+      <trans-unit id="tt_address.vat-number">
+        <target>USt-IdNr.</target>
+      </trans-unit>
+      <trans-unit id="tt_address.palette.legal">
+        <target>Rechtliche Angaben (Impressum)</target>
+      </trans-unit>
+      <trans-unit id="tt_address.tab.opening-hours">
+        <target>Öffnungszeiten</target>
+      </trans-unit>
+      <trans-unit id="tt_address.opening-hours">
+        <target>Öffnungszeiten</target>
+      </trans-unit>
+      <trans-unit id="tt_address.opening-hours-description">
+        <target>Hinweis zu den Öffnungszeiten</target>
+      </trans-unit>
+      <trans-unit id="tt_address.opening-hours-description.description">
+        <target>Freitext unter den Öffnungszeiten, z. B. Betriebsferien.</target>
+      </trans-unit>
+      <trans-unit id="opening-hours">
+        <target>Öffnungszeit</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days">
+        <target>Tage</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days-title">
+        <target>Bezeichnung der Tage</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days-title.description">
+        <target>Ersetzt die Liste der Tage in der Ausgabe, z. B. „Montag - Donnerstag“.</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.open-at">
+        <target>Öffnet um</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.close-at">
+        <target>Schließt um</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.category">
+        <target>Art</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.category.description">
+        <target>Unterkategorie der Kategorie mit der Kennung „opening-hours-type“, z. B. Geschäftszeiten oder Wareneingang.</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.monday">
+        <target>Montag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.tuesday">
+        <target>Dienstag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.wednesday">
+        <target>Mittwoch</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.thursday">
+        <target>Donnerstag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.friday">
+        <target>Freitag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.saturday">
+        <target>Samstag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.sunday">
+        <target>Sonntag</target>
+      </trans-unit>
+      <trans-unit id="address.title">
+        <target>Adresse</target>
+      </trans-unit>
+      <trans-unit id="address.description">
+        <target>Adresse mit Kontaktdaten und Öffnungszeiten</target>
+      </trans-unit>
+      <trans-unit id="address.flexform">
+        <target>Optionen</target>
+      </trans-unit>
+      <trans-unit id="address.variant.default">
+        <target>Adresse</target>
+      </trans-unit>
+      <trans-unit id="address.variant.imprint">
+        <target>Impressum</target>
+      </trans-unit>
+      <trans-unit id="flexform.sheet.main">
+        <target>Adresse</target>
+      </trans-unit>
+      <trans-unit id="flexform.sheet.display">
+        <target>Anzeige</target>
+      </trans-unit>
+      <trans-unit id="flexform.sheet.seo">
+        <target>Strukturierte Daten</target>
+      </trans-unit>
+      <trans-unit id="flexform.address">
+        <target>Adressdatensatz</target>
+      </trans-unit>
+      <trans-unit id="flexform.show-name">
+        <target>Name anzeigen</target>
+      </trans-unit>
+      <trans-unit id="flexform.show-description">
+        <target>Beschreibung anzeigen</target>
+      </trans-unit>
+      <trans-unit id="flexform.show-location">
+        <target>Postanschrift anzeigen</target>
+      </trans-unit>
+      <trans-unit id="flexform.show-contact">
+        <target>Kontaktdaten anzeigen</target>
+      </trans-unit>
+      <trans-unit id="flexform.show-url">
+        <target>Website anzeigen</target>
+      </trans-unit>
+      <trans-unit id="flexform.show-opening-hours">
+        <target>Öffnungszeiten anzeigen</target>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data">
+        <target>Typ</target>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data.description">
+        <target>Gibt die Adresse als JSON-LD für Suchmaschinen aus.</target>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data.none">
+        <target>Keine</target>
+      </trans-unit>
+      <trans-unit id="flexform.structured-data.local-business">
+        <target>Lokales Unternehmen (LocalBusiness)</target>
+      </trans-unit>
+      <trans-unit id="flexform.opening-hours-category">
+        <target>Öffnungszeiten in den strukturierten Daten</target>
+      </trans-unit>
+      <trans-unit id="flexform.opening-hours-category.description">
+        <target>Nur Öffnungszeiten dieser Art werden übernommen.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

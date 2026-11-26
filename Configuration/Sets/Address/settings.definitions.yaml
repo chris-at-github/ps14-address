@@ -1,0 +1,11 @@
+categories:
+  address:
+    label: 'Address'
+
+settings:
+  address.provider:
+    type: int
+    default: 0
+    label: 'Provider address'
+    description: 'Uid of the tt_address record of the site provider, available as {provider} in the page template (e.g. footer)'
+    category: address

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2026-11-26T00:00:00Z" product-name="ps14_address" target-language="de">
+    <header/>
+    <body>
+      <trans-unit id="address.maps-link">
+        <target>Auf der Karte anzeigen</target>
+      </trans-unit>
+      <trans-unit id="address.phone">
+        <target>Telefon</target>
+      </trans-unit>
+      <trans-unit id="address.email">
+        <target>E-Mail</target>
+      </trans-unit>
+      <trans-unit id="address.opening-hours">
+        <target>Öffnungszeiten</target>
+      </trans-unit>
+      <trans-unit id="address.directors">
+        <target>Geschäftsführung</target>
+      </trans-unit>
+      <trans-unit id="address.vat-number">
+        <target>USt-IdNr.</target>
+      </trans-unit>
+      <trans-unit id="address.commercial-register">
+        <target>Handelsregister</target>
+      </trans-unit>
+      <trans-unit id="address.registered-office">
+        <target>Sitz der Gesellschaft</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.monday">
+        <target>Montag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.tuesday">
+        <target>Dienstag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.wednesday">
+        <target>Mittwoch</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.thursday">
+        <target>Donnerstag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.friday">
+        <target>Freitag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.saturday">
+        <target>Samstag</target>
+      </trans-unit>
+      <trans-unit id="opening-hours.days.sunday">
+        <target>Sonntag</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
