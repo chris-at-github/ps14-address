@@ -18,12 +18,11 @@ Adressen als Inhaltselement mit JSON-LD aus.
 
 - `composer require ps14/ps14_address` (bringt `friendsoftypo3/tt-address`
   mit), danach `typo3 extension:setup -e ps14_address`.
-- TypoScript in
-  `ps14_site/Configuration/TypoScript/Extensions/Ps14Address.setup.typoscript`
-  einbinden:
-  `@import 'EXT:ps14_address/Configuration/TypoScript/setup.typoscript'`
-- Site Set `ps14/address` in `config/sites/<site>/config.yaml` unter
-  `dependencies` eintragen, `address.provider` in `settings.yaml` setzen.
+- Site Set `ps14/address` (TypoScript und Setting `address.provider`) in
+  `packages/ps14_site/Configuration/Sets/Site/config.yaml` unter
+  `dependencies` eintragen (hängt von `foundation/settings` ab, lädt danach:
+  Foundation > ps14-Pakete > Sitepackage), `address.provider` in
+  `settings.yaml` setzen.
 - Für die Art der Öffnungszeiten eine Kategorie mit der Kennung
   `opening-hours-type` anlegen, darunter die Arten (z. B. Geschäftszeiten).
 - Styles für den Block `address` liegen im Projekt (`ps14_site`).
